@@ -1,2 +1,18 @@
-bash f1exposure.sh --config
-bash f1exposure.sh 
+[~]$ bash f1exposure.sh --config
+[~]$ bash f1exposure.sh 
+
+[~]$ alias f1
+alias f1='bash /home/esotericwarfare/scripts/f1exposure.sh'
+[~]$ f1
+
+  Canadian Grand Prix — Montreal
+  Zona: Argentina (UTC-03:00)
+  Sesion               Hora local        Falta
+  -----------------------------------------
+  Free Practice 1      Fri 22 13:30      19h 39m 20s
+  Sprint Qualifying    Fri 22 17:30      23h 39m 20s
+  Sprint               Sat 23 13:00      1d 19h 09m 20s
+  Qualifying           Sat 23 17:00      1d 23h 09m 20s
+  Grand Prix           Sun 24 17:00      2d 23h 09m 20s
+
+[~]$ 
